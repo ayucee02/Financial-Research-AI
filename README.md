@@ -4,7 +4,7 @@
 
 Financial Research AI automates company research through a coordinated workflow of specialized AI agents. It gathers information, performs financial analysis, and generates structured research reports through an interactive dashboard.
 
-[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen?style=for-the-badge)](https://financial-research-ai-kdxhpzvnd5zgxhtagv2ka.streamlit.app/)
+[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen?style=for-the-badge)](https://financial-research-ai-kdxhpzvnd5dzgxhtavg2ka.streamlit.app/)
 
 [![GitHub](https://img.shields.io/badge/GitHub-Repository-black?style=for-the-badge&logo=github)](https://github.com/ayucee02/Financial-Research-AI)
 ## 🚀 Features
