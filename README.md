@@ -1,60 +1,108 @@
-# Financial Researcher — Multi-Agent AI System
+# 📊 Financial Research AI
 
-A multi-agent financial research workflow built using CrewAI as part of Ed Donner's Agentic AI coursework.
+**An AI-powered multi-agent financial research system built using CrewAI and Streamlit.**
 
-## Overview
+Financial Research AI automates company research through a coordinated workflow of specialized AI agents. It gathers information, performs financial analysis, and generates structured research reports through an interactive dashboard.
 
-The Financial Researcher project demonstrates how multiple specialized AI agents can collaborate to conduct research, analyze information, and generate structured financial research reports.
+## 🚀 Features
 
-## Multi-Agent Workflow
+- **Multi-Agent Architecture:** Specialized AI agents collaborate to perform financial research and analysis.
+- **Automated Research:** Generate company research reports by entering a company name.
+- **Financial Analysis:** Analyze gathered information and identify relevant insights.
+- **Interactive Dashboard:** Streamlit-based interface for initiating research and viewing results.
+- **Event Tracking:** Monitor agent and task execution through a real-time activity timeline.
+- **Report Generation:** View reports in Markdown and download them for later reference.
 
-The system uses specialized agents with distinct responsibilities:
+## 🏗️ Architecture
 
-- **Researcher:** Gathers relevant information and performs research.
-- **Analyst:** Examines the collected information and identifies insights.
-- **Reporting:** Organizes findings into a structured research report.
+The application uses a sequential multi-agent workflow.
 
-*Refer to the original agent and task configurations for the exact roles and responsibilities.*
+1. **Senior Financial Researcher:** Conducts company research and gathers relevant information.
+2. **Market Analyst and Report Writer:** Analyzes the research findings and prepares a structured report.
 
-## Technologies
+The CrewAI framework coordinates agent execution, while Streamlit provides the user-facing interface.
+
+## 🛠️ Tech Stack
 
 - Python
 - CrewAI
+- Streamlit
 - Large Language Models (LLMs)
+- Gemini API
 - YAML
-- Gemini API (development configuration, where applicable)
+- Git and GitHub
 
-## Project Structure
+## 📂 Project Structure
 
-- `src/`: Application source code
-- `config/agents.yaml`: Agent configurations
-- `config/tasks.yaml`: Task definitions
-- `crew.py`: Crew orchestration
-- `main.py`: Application entry point
-
-## Running the Project
-
-1. Install the required dependencies.
-2. Configure the required API credentials in a local `.env` file.
-3. Navigate to the project directory.
-4. Run:
-
-```bash
-crewai run
+```text
+Financial-Research-AI/
+│
+├── app.py
+├── src/
+│   └── financial_researcher/
+│       ├── config/
+│       │   ├── agents.yaml
+│       │   └── tasks.yaml
+│       ├── tools/
+│       ├── crew.py
+│       ├── main.py
+│       └── event_tracker.py
+│
+├── knowledge/
+├── output/
+├── .env
+├── .gitignore
+├── pyproject.toml
+├── uv.lock
+└── README.md
 ```
 
-Check the project configuration for the exact provider and required environment variables.
+## ⚙️ Installation and Setup
 
-## Learning Outcomes
+### 1. Clone the repository
 
-- Understanding multi-agent collaboration
-- Defining specialized agent roles
-- Configuring tasks and workflows
-- Coordinating research and analysis
-- Generating structured reports
+```bash
+git clone https://github.com/ayucee02/Financial-Research-AI.git
+cd Financial-Research-AI
+```
 
-## Attribution
+### 2. Install dependencies
 
-Based on the Financial Researcher reference implementation from [Ed Donner's Agentic AI course repository](https://github.com/ed-donner/agents/tree/main/3_crewai/reference/financial_researcher).
+Install [uv](https://docs.astral.sh/uv/) if you haven't already.
 
-This documentation describes the coursework reference implementation and does not imply that every component was independently developed.
+```bash
+uv sync
+```
+
+### 3. Configure environment variables
+
+Create a `.env` file in the project root and add the API credentials required by your configured LLM provider.
+
+**Never upload your API keys or `.env` file to GitHub.**
+
+### 4. Run the application
+
+```bash
+uv run streamlit run app.py
+```
+
+The dashboard will open in your browser.
+
+## 📸 Application Preview
+
+Screenshots of the dashboard and generated research reports will be added here.
+
+## 🎯 Learning Outcomes
+
+- Building multi-agent AI applications using CrewAI.
+- Designing sequential agent workflows.
+- Integrating AI agents with a Streamlit frontend.
+- Implementing event-based execution tracking.
+- Generating structured reports using LLMs.
+- Managing Python projects and dependencies using uv.
+
+## 📚 Acknowledgements
+
+This project is based on the Financial Researcher reference implementation from [Ed Donner's Agentic AI course repository](https://github.com/ed-donner/agents).
+
+It was developed and extended as part of my exploration of multi-agent AI systems.
