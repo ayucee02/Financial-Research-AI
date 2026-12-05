@@ -13,6 +13,14 @@ Financial Research AI automates company research through a coordinated workflow 
 - **Event Tracking:** Monitor agent and task execution through a real-time activity timeline.
 - **Report Generation:** View reports in Markdown and download them for later reference.
 
+## 📸 Application Preview
+
+### Financial Research Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Agent Activity Timeline
+![Agent Activity Timeline](screenshots/agent-timeline.png)
+
 ## 🏗️ Architecture
 
 The application uses a sequential multi-agent workflow.
