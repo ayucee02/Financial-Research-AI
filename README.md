@@ -13,6 +13,10 @@ Financial Research AI automates company research through a coordinated workflow 
 - **Event Tracking:** Monitor agent and task execution through a real-time activity timeline.
 - **Report Generation:** View reports in Markdown and download them for later reference.
 
+[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen?style=for-the-badge)](https://financial-research-ai-kdxhpzvnd5zgxhtagv2ka.streamlit.app/)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-black?style=for-the-badge&logo=github)](https://github.com/ayucee02/Financial-Research-AI)
+
 ## 📸 Application Preview
 
 ### Financial Research Dashboard
